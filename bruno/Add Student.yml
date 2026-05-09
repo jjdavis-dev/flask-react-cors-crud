@@ -1,0 +1,22 @@
+info:
+  name: Add Student
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://127.0.0.1:5000/add_student
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Lucas Davis",
+        "email": "Lucas@example.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

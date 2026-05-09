@@ -1,0 +1,21 @@
+info:
+  name: Update Student
+  type: http
+
+http:
+  method: PUT
+  url: http://127.0.0.1:5000/update_student/1
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Joni Updated",
+        "email": "Joni.updated@example.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
